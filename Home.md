@@ -9,7 +9,7 @@ Code samples for report executions and web interfaces can be found in the TestAn
 Overview
 
 Seal Overview
-
+![](https://camo.githubusercontent.com/23aea83789ccacb1668804d7eaf399c5a45acb7d/687474703a2f2f7365616c7265706f72742e6f72672f496d616765732f6f766572766965775365616c2e706e67)
 Main Entities: Repository and Reports
 
 The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.
@@ -75,13 +75,12 @@ Check if the 'Pre Execution Script' returns '0' or option to cancel if no record
 Execute the output on the selected Device
 Execute the 'Post Execution Script'
 Report Model Class Diagram
-
-Seal Class Diagram
-
+![](https://camo.githubusercontent.com/81e4ce58bebdbe9e91a24b660b6d54de317d8a74/687474703a2f2f7365616c7265706f72742e6f72672f496d616765732f7365616c436c6173734469616772616d2e706e67)
+ 
 Report Result Class Diagram
 
-Repository Class Diagram
+![](https://camo.githubusercontent.com/c46bdf2556c9fb33853d894f9c066bd3fc4d1fa3/687474703a2f2f7365616c7265706f72742e6f72672f496d616765732f726573756c74436c6173734469616772616d2e706e67)
 
 Repository and Security Class Diagram
 
-Repository Class Diagram
+![](https://camo.githubusercontent.com/94ab79cf6288b59acfafcc4398bc798545dd11a0/687474703a2f2f7365616c7265706f72742e6f72672f496d616765732f7265706f7369746f7279436c6173734469616772616d2e706e67)
