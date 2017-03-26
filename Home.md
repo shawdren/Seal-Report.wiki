@@ -1,20 +1,19 @@
-For end-users and especially report designers, the product aims to be self-documented as a description is displayed for each field edited.
+SealReport的设计是为了终端用户以及特别是报表的设计者，SealReport的目标是使用自叙述文档的方式显示每一个编辑字段。
 
-Quick start guides for building reports are available at the Seal Report Web site.
+快速开始的指导构建一个可运行的SearReport报表站点。
 
-Use the Seal Report Forum to get free support, information and hints on the product.
+SealReport论坛上获取免费的支持，产品信息和使用技巧。
 
-Code samples for report executions and web interfaces can be found in the TestAndSamples project of the solution.
+报表的执行和web接口可以在TestAndSamples解决方案的代码示例中找到。
 
-Overview
-
-Seal Overview
+SealReport 概览
 ![](https://camo.githubusercontent.com/23aea83789ccacb1668804d7eaf399c5a45acb7d/687474703a2f2f7365616c7265706f72742e6f72672f496d616765732f6f766572766965775365616c2e706e67)
-Main Entities: Repository and Reports
 
-The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.
-In addition, the repository contains extra folders for the Settings (configuration and dictionary for translations), the Views (used to render report result), the Security (configuration and providers) and the Themes (used for choosing basic colors).
-The repository root folder is located in "C:\ProgramData\Seal Report Repository".
+主实体: Repository（存储库） and Reports（报表）
+
+这个存储库保存了所有的SealReport管理的实体：数据源，设备和报表。
+另外，存储库也包含了额外的设置文件夹（配置和翻译字典）， 试图（用于渲染报表结果），安全（配置和提供器），样式（用于选择基本颜色）。
+存储库的根目录在 "C:\ProgramData\Seal Report Repository".
 
 A report is composed of Data Sources, Models, Views and optional Tasks, Outputs and Schedules. The report may also reference Views Templates and Themes located in the repository.
 
